@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shanzay Sarwar — Portfolio</title>
+  <meta name="description" content="Personal portfolio website for CSC 337 assignment.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- IMPORTANT: CSS FILE MUST BE IN THE SAME FOLDER -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="site-title">Shanzay Sarwar — Portfolio</h1>
+      <p class="subtitle">Web Programming Languages — CSC 337</p>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="container">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="hobbies.html">My Hobbies</a></li>
+        <li><a href="media.html">My Favorite Media</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="intro-card">
+      <h2>Welcome!</h2>
+      <p>This multi-page portfolio is built according to CSC 337 Assignment 2 requirements, using HTML + external CSS with Flexbox and Grid layouts. It includes a navigation bar, favicon, media embeds, styled tables, lists, images, and a Google Map on the contact page.</p>
+
+      <div class="cta-row">
+        <a class="btn" href="hobbies.html">See My Hobbies</a>
+        <a class="btn ghost" href="media.html">See My Media</a>
+      </div>
+    </section>
+
+    <section class="features">
+      <article>
+        <h3>About this site</h3>
+        <p>Designed with semantic HTML5 and structured using modern CSS (Flexbox + Grid). Fully responsive layout.</p>
+      </article>
+
+      <article>
+        <h3>Viva & Submission</h3>
+        <p>Upload the complete project to GitHub and submit the repository link to LMS. Viva will be based on the submitted work.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Shanzay Sarwar — CSC 337</p>
+    </div>
+  </footer>
+</body>
+</html>
+/* External stylesheet: style.css */
+:root{
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --accent:#1f2937;
+  --accent-2:#2563eb;
+  --muted:#6b7280;
+  --max-width:1100px;
+  --radius:12px;
+  --gap:18px;
+  --container-padding:18px;
+}
+
+*{box-sizing:border-box}
+body{
+  font-family:Arial, Helvetica, sans-serif;
+  background:var(--bg);
+  color:#111;
+  margin:0;
+  line-height:1.45;
+}
+
+.container{
+  max-width:var(--max-width);
+  margin:0 auto;
+  padding:var(--container-padding);
+}
+
+/* Header */
+.site-header{
+  background:linear-gradient(90deg,var(--accent),#374151);
+  color:#fff;
+  padding:25px 0;
+}
+.header-inner{
+  text-align:center;
+}
+.subtitle{
+  margin-top:5px;
+  font-size:14px;
+  opacity:0.9;
+}
+
+/* Navigation Bar */
+.main-nav{
+  background:#fff;
+  box-shadow:0 1px 3px rgba(0,0,0,0.1);
+}
+.main-nav ul{
+  list-style:none;
+  margin:0;
+  padding:10px;
+  display:flex;
+  justify-content:center;
+  gap:18px;
+}
+.main-nav a{
+  text-decoration:none;
+  color:var(--accent);
+  font-weight:bold;
+  padding:8px 14px;
+  border-radius:8px;
+}
+.main-nav a:hover{
+  background:rgba(37,99,235,0.1);
+}
+.main-nav a.active{
+  background:var(--accent-2);
+  color:#fff;
+}
+
+/* Home Page Cards */
+.intro-card{
+  background:var(--card);
+  padding:25px;
+  margin-top:20px;
+  border-radius:var(--radius);
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.cta-row{
+  margin-top:15px;
+  display:flex;
+  gap:12px;
+}
+.btn{
+  background:var(--accent-2);
+  color:#fff;
+  padding:10px 14px;
+  border-radius:8px;
+  text-decoration:none;
+}
+.btn.ghost{
+  background:transparent;
+  border:2px solid var(--accent-2);
+  color:var(--accent-2);
+}
+
+/* Features Section */
+.features{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+  margin-top:25px;
+}
+.features article{
+  background:var(--card);
+  padding:16px;
+  border-radius:10px;
+  box-shadow:0 4px 14px rgba(0,0,0,0.08);
+}
+
+/* Footer */
+.site-footer{
+  background:#111;
+  color:#fff;
+  text-align:center;
+  padding:20px;
+  margin-top:40px;
+}
